@@ -1,5 +1,13 @@
-<<<<<<< HEAD
-**About Tukui Community:**
+## Welcome to the ElvUI_Paradium wiki!
+
+**About Paradium and our UI:** _Coming Soon_
+
+
+***
+
+
+
+**About Tuki Community and its UI:**
 
 Tukui is a community revolving around sharing, coding and gaming.  
 A valuable resource for people who want to make the most of their World of Warcraft user interface.  
@@ -18,6 +26,5 @@ and interfaces for World of Warcraft including the very popular user interfaces 
 **Wiki and Guides:**
 
 Please check out the sections of our sidebar on the right side of this page ---------->  
-=======
-Welcome to the ElvUI_Paradium wiki!
->>>>>>> 527698ca244c014269130b274612baa0ee20083b
+
+
